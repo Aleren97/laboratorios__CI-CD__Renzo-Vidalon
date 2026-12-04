@@ -11,7 +11,7 @@ jobs:
     steps:
       - name: Saludar
         run: echo 'Hola desde GitHub Actions'
-      - name: Fallo controlado
-        run: exit 1
+      - name: Quitando el fallo
+        run: echo 'El fallo ha sido quitado.'
       - name: Mostrar fecha
         run: date
