@@ -12,6 +12,6 @@ jobs:
       - name: Saludar
         run: echo 'Hola desde GitHub Actions'
       - name: Fallo controlado
-        run: exit l
+        run: exit 1
       - name: Mostrar fecha
         run: date
